@@ -1,0 +1,38 @@
+{
+  "okulAdi": "ATATÜRK ORTAOKULU",
+  "duyuru": {
+    "baslik": "BİLİM ŞENLİĞİ VE PROJE SERGİSİ",
+    "detay": "5 Ocak Salı, Saat 14.00 - Çok Amaçlı Salon",
+    "gununBilgisi": "Dünyanın ilk kütüphanesinin Asurlular tarafından Ninova'da kurulduğunu biliyor musunuz?"
+  },
+  "kayanBant": [
+    "Yarın 5. ve 6. sınıfların deneme sınavı sonuçları açıklanacaktır.",
+    "Kütüphane kitap iade haftası başlamıştır.",
+    "Herkese iyi dersler dileriz!"
+  ],
+  "dogumGunleri": [
+    { "ad": "Elif Y.", "sinif": "5-A", "tarih": "29 Aralık" },
+    { "ad": "Kerem S.", "sinif": "6-C", "tarih": "30 Aralık" },
+    { "ad": "Zeynep A.", "sinif": "7-B", "tarih": "1 Ocak" }
+  ],
+  "nobetciler": {
+    "ogretmenler": [
+      "Bahçe: Ali Yılmaz",
+      "1. Kat: Fatma Çelik",
+      "2. Kat: Mehmet Kaya"
+    ],
+    "ogrenciler": [
+      "Danışma: Berke T. (8-A)",
+      "İdari Kat: Melis K. (8-C)"
+    ]
+  },
+  "basarilar": [
+    { "ad": "Ahmet T.", "sinif": "8-A", "not": "Deneme Sınavı 1." },
+    { "ad": "Ayşe N.", "sinif": "8-B", "not": "Deneme Sınavı 2." },
+    { "ad": "Mustafa K.", "sinif": "8-C", "not": "Deneme Sınavı 3." },
+    { "ad": "Umut Ş.", "sinif": "6-A", "not": "Satranç Turnuvası 1." },
+    { "ad": "Melis V.", "sinif": "7-C", "not": "İl Geneli Resim Yarışması 2." },
+    { "ad": "Ceren E.", "sinif": "8-A", "not": "Atletizm 100m 1." },
+    { "ad": "Emre B.", "sinif": "8-D", "not": "Kodlama Şenliği 1." }
+  ]
+}
